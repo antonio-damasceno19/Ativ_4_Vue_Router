@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "dev": "cd ecommerce-vue && npm run dev",
+    "build": "cd ecommerce-vue && npm run build"
+  },
+  "dependencies": {
+    "primeicons": "^7.0.0",
+    "primevue": "^4.5.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.4",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^4.2.4"
+  }
+}
